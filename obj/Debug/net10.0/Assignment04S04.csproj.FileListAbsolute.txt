@@ -1,0 +1,15 @@
+C:\Users\dell\source\repos\Assignment04S04OOP\Assignment04S04\obj\Debug\net10.0\Assignment04S04.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\source\repos\Assignment04S04OOP\Assignment04S04\obj\Debug\net10.0\Assignment04S04.AssemblyInfoInputs.cache
+C:\Users\dell\source\repos\Assignment04S04OOP\Assignment04S04\obj\Debug\net10.0\Assignment04S04.AssemblyInfo.cs
+C:\Users\dell\source\repos\Assignment04S04OOP\Assignment04S04\obj\Debug\net10.0\Assignment04S04.csproj.CoreCompileInputs.cache
+C:\Users\dell\source\repos\Assignment04S04OOP\Assignment04S04\bin\Debug\net10.0\Assignment04S04.exe
+C:\Users\dell\source\repos\Assignment04S04OOP\Assignment04S04\bin\Debug\net10.0\Assignment04S04.deps.json
+C:\Users\dell\source\repos\Assignment04S04OOP\Assignment04S04\bin\Debug\net10.0\Assignment04S04.runtimeconfig.json
+C:\Users\dell\source\repos\Assignment04S04OOP\Assignment04S04\bin\Debug\net10.0\Assignment04S04.dll
+C:\Users\dell\source\repos\Assignment04S04OOP\Assignment04S04\bin\Debug\net10.0\Assignment04S04.pdb
+C:\Users\dell\source\repos\Assignment04S04OOP\Assignment04S04\obj\Debug\net10.0\Assignment04S04.dll
+C:\Users\dell\source\repos\Assignment04S04OOP\Assignment04S04\obj\Debug\net10.0\refint\Assignment04S04.dll
+C:\Users\dell\source\repos\Assignment04S04OOP\Assignment04S04\obj\Debug\net10.0\Assignment04S04.pdb
+C:\Users\dell\source\repos\Assignment04S04OOP\Assignment04S04\obj\Debug\net10.0\Assignment04S04.genruntimeconfig.cache
+C:\Users\dell\source\repos\Assignment04S04OOP\Assignment04S04\obj\Debug\net10.0\ref\Assignment04S04.dll
+C:\Users\dell\source\repos\Assignment04S04OOP\Assignment04S04\obj\Debug\net10.0\Assignme.0CF5C5A2.Up2Date
